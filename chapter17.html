@@ -1,0 +1,224 @@
+<!-- This is the file chapter17.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1">
+    <meta name="description"
+          content="Explore technology, careers, and innovation.">
+    <title>Buffalo State Technology Showcase</title>
+    <style>
+        body{
+            /* CHAPTER 17 - WEBSITE DEPLOYMENT * - chapter17.css/
+/* Universal selector */
+* {
+    box-sizing: border-box;
+}
+/* General page styles */
+body {
+    margin: 0;
+    font: 1rem/1.6 Arial, sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+}
+/* Header */
+header {
+    background-color: #242424;
+    color: white;
+    text-align: center;
+    padding: 2rem;
+}
+header h1 {
+    margin: 0;
+}
+/* Flexbox navigation */
+
+nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 2rem;
+    background-color: #b84008;
+    padding: 1rem;
+}
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+nav a:hover {
+    text-decoration: underline;
+}
+/* Main content */
+main {
+    max-width: 1100px;
+    margin: auto;
+    padding: 1.5rem;
+}
+section {
+    margin-bottom: 2rem;
+}
+h2, h3 {
+    color: #b84008;
+}
+/* Hero section */
+.hero {
+    text-align: center;
+    padding: 1rem;
+}
+/* CSS Grid */
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+}
+/* Technology cards */
+.card {
+    background-color: white;
+    padding: 1.5rem;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    box-shadow: 0 3px 6px #0002;
+    transition: transform 0.3s;
+}
+.card:hover {
+    transform: translateY(-5px);
+}
+/* Resources section */
+.resources {
+    background-color: #ffe8d5;
+    padding: 2rem;
+    text-align: center;
+    border-radius: 10px;
+}
+/* Button styling */
+.button {
+    display: inline-block;
+    background-color: #b84008;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 5px;
+    text-decoration: none;
+    transition: background-color 0.3s;
+}
+.button:hover {
+    background-color: #242424;
+}
+/* Accessibility */
+a:focus-visible {
+    outline: 3px solid #0066cc;
+    outline-offset: 4px;
+}
+.skip {
+    position: absolute;
+    left: -9999px;
+}
+.skip:focus {
+    left: 1rem;
+    top: 1rem;
+    background-color: white;
+    color: black;
+    padding: 10px;
+    z-index: 10;
+}
+/* Footer */
+footer {
+    background-color: #242424;
+    color: white;
+    text-align: center;
+    padding: 1rem;
+}
+footer a {
+    color: white;
+}
+/* Responsive design */
+@media (max-width: 700px) {
+    .cards {
+        grid-template-columns: 1fr;
+    }
+    nav {
+        flex-direction: column;
+        align-items: center;
+        gap: 0.75rem;
+    }
+
+    header h1 {
+        font-size: 1.5rem;
+    }
+}
+/* Reduced motion accessibility */
+@media (prefers-reduced-motion: reduce) {
+    .card, .button {
+        transition: none;
+    }
+    .card:hover {
+
+        transform: none;
+    }
+}
+
+        }
+    </style>
+    <link rel="stylesheet" href="chapter17.css">
+</head>
+<body>
+    <a class="skip" href="#main">Skip to main content</a>
+    <header id="home">
+        <h1>Buffalo State Technology Showcase</h1>
+        <p>Explore. Create. Innovate.</p>
+    </header>
+    <nav aria-label="Main navigation">
+        <a href="#home">Home</a>
+        <a href="#technology">Technology</a>
+        <a href="#careers">Careers</a>
+        <a href="#resources">Resources</a>
+    </nav>
+    <main id="main">
+        <section class="hero">
+            <h2>Discover the Future of Technology</h2>
+            <p>Technology connects people, ideas,
+               education, and innovation across disciplines.</p>
+        </section>
+        <section id="technology" class="cards">
+            <article class="card">
+                <h3>Web Development</h3>
+                <p>Create responsive and accessible
+                   websites using HTML and CSS.</p>
+            </article>
+            <article class="card">
+                <h3>Cybersecurity</h3>
+                <p>Protect information, systems,
+                   and computer networks.</p>
+            </article>
+            <article class="card">
+                <h3>Data Analytics</h3>
+                <p>Transform data into meaningful
+                   insights and business decisions.</p>
+            </article>
+        </section>
+        <section id="careers">
+            <h2>Technology Career Opportunities</h2>
+            <ul>
+                <li>Web Developer</li>
+                <li>Cybersecurity Analyst</li>
+                <li>Database Administrator</li>
+                <li>Systems Analyst</li>
+                <li>Data Scientist</li>
+            </ul>
+        </section>
+        <section id="resources" class="resources">
+
+            <h2>Ready to Launch Your Website?</h2>
+            <p>Publish your website using GitHub Pages!</p>
+            <a class="button" href="https://pages.github.com/">
+                Explore GitHub Pages
+            </a>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2026 CIS 375 Web Design | Chapter 17</p>
+        <a href="#home">Back to Top</a>
+    </footer>
+</body>
+</html>
